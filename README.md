@@ -2,19 +2,28 @@
 
 A self-driving 4WD robot car that detects obstacles with an HC-SR04 ultrasonic sensor mounted on a servo, stops, scans left and right, and turns toward the clearer side.
 
-▶️ **Video:** https://youtu.be/ZJo51NG7Zns
-🎓 **FREE Arduino UNO Mastery Course:** https://earglelabs.com/courses/arduino-uno-mastery-course/
-🌐 **eARgle Innovation Labs:** https://earglelabs.com
-📺 **YouTube:** [ARUN ROSHAN TECH](https://www.youtube.com/@ArunRoshanTechOfficial)
+- ▶️ **Video:** https://youtu.be/ZJo51NG7Zns
+- 🎓 **FREE Arduino UNO Mastery Course:** https://earglelabs.com/courses/arduino-uno-mastery-course/
+- 🌐 **eARgle Innovation Labs:** https://earglelabs.com
+- 📺 **YouTube:** [ARUN ROSHAN TECH](https://www.youtube.com/@ArunRoshanTechOfficial)
 
-## Components
-- Arduino UNO
-- HC-SR04 Ultrasonic Sensor
-- SG90 Servo Motor
-- L298N Motor Driver
-- 4 × BO Motors + 4WD Car Chassis
-- Li-ion Battery Pack (2S/3S) + switch
-- Jumper wires
+## Components — buy from Robolark
+- [Arduino UNO](https://thrive.zohopublic.in/aref/nX6qO2lQUm/9NVNGoOPM)
+- [Arduino UNO USB Cable](https://thrive.zohopublic.in/aref/nX6qO2lQUm/q4n48zGCN)
+- [HC-SR04 Ultrasonic Sensor](https://thrive.zohopublic.in/aref/nX6qO2lQUm/q4n4nPL6Z)
+- [SG90 Servo Motor](https://thrive.zohopublic.in/aref/nX6qO2lQUm/4AO6vB0jV)
+- [L298N Motor Driver](https://thrive.zohopublic.in/aref/nX6qO2lQUm/zpyWABJzT)
+- [4WD Acrylic Chassis Kit with BO Motors](https://thrive.zohopublic.in/aref/nX6qO2lQUm/Szt9ZzcGy)
+- [18650 Li-ion Battery 2500mAh](https://thrive.zohopublic.in/aref/nX6qO2lQUm/UAS9g44jV)
+- [18650 Battery Holder](https://thrive.zohopublic.in/aref/nX6qO2lQUm/spAq795ay)
+- [Slide Switch](https://thrive.zohopublic.in/aref/nX6qO2lQUm/BObKiecWr)
+- [Jumper Wires (Male–Female)](https://thrive.zohopublic.in/aref/nX6qO2lQUm/OKWTBhU6z)
+- [Jumper Wires (Male–Male)](https://thrive.zohopublic.in/aref/nX6qO2lQUm/JKbBqEA81)
+- [Jumper Wires (Female–Female)](https://thrive.zohopublic.in/aref/nX6qO2lQUm/SztA9qMIU)
+
+🏪 [Robolark store](https://thrive.zohopublic.in/aref/nX6qO2lQUm/tCsCshCP7)
+
+> Affiliate links — buying through them supports the channel at no extra cost to you.
 
 ## Circuit connections
 | Module | Pin | Arduino UNO |
